@@ -12,7 +12,6 @@ import { HOME_SECTIONS } from './homepageSections';
 import {
   ENROL_PATH,
   PROGRAMME_COMMENCEMENT_DATE,
-  PROGRAMME_PATHS_LABEL,
   PROGRAMME_REGISTRATION_DEADLINE,
 } from './programmeRegistration';
 
@@ -95,8 +94,8 @@ export const SEO_BY_PATH = {
   },
   [ENROL_PATH]: {
     canonicalPath: ENROL_PATH,
-    title: `Enrol — Register Interest in Digital Skills Training ${titleSuffix}`,
-    description: `Register for ZEF's pilot programme, including ${PROGRAMME_PATHS_LABEL}, by ${PROGRAMME_REGISTRATION_DEADLINE}. The programme commences on ${PROGRAMME_COMMENCEMENT_DATE}.`,
+    title: `Enrol — Express Interest for a Later Edition ${titleSuffix}`,
+    description: `Applications for ZEF Bootcamp edition 007 closed on ${PROGRAMME_REGISTRATION_DEADLINE}. The current bootcamp commences on ${PROGRAMME_COMMENCEMENT_DATE}. Express your interest to be positioned for a subsequent edition.`,
     keywords: `enrol ZEF, enroll ZEF, digital skills training interest, course expression of interest, ${SITE_KEYWORDS}`,
     ogType: 'website',
   },

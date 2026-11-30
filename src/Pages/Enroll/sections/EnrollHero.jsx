@@ -2,7 +2,7 @@ import {
   CTA_PRIMARY,
   SECTION_CONTAINER,
 } from '../../../components/Homepage/shared/sectionUi';
-import { ProgrammeDates } from '../../../components/programme/ProgrammeDates';
+import { PROGRAMME_COMMENCEMENT_ISO } from '../../../config/programmeRegistration';
 import { ENROLL_PAGE } from '../enrollContent';
 
 function EnrollHero() {
@@ -41,11 +41,26 @@ function EnrollHero() {
               </a>
             </div>
           </div>
-          <ProgrammeDates
-            tone="dark"
-            variant="cards"
-            className="mx-auto w-full max-w-md lg:mx-0 lg:max-w-none"
-          />
+          <dl className="mx-auto grid w-full max-w-md gap-3 text-left sm:grid-cols-2 lg:mx-0 lg:max-w-none lg:grid-cols-1">
+            <div className="rounded-2xl border border-white/15 bg-white/[0.07] px-5 py-5">
+              <dt className="text-xs font-semibold uppercase tracking-[0.14em] text-green-300">
+                Edition 007
+              </dt>
+              <dd className="mt-2 text-xl font-semibold text-white">
+                {ENROLL_PAGE.closedLabel}
+              </dd>
+            </div>
+            <div className="rounded-2xl border border-white/15 bg-white/[0.07] px-5 py-5">
+              <dt className="text-xs font-semibold uppercase tracking-[0.14em] text-green-300">
+                {ENROLL_PAGE.currentBootcampLabel}
+              </dt>
+              <dd className="mt-2 text-xl font-semibold text-white">
+                <time dateTime={PROGRAMME_COMMENCEMENT_ISO}>
+                  {ENROLL_PAGE.currentBootcampValue}
+                </time>
+              </dd>
+            </div>
+          </dl>
         </div>
       </div>
     </section>
